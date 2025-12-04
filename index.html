@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NoriNomu - Craving authentic Japanese flavours? Browse, pick, and get your favourites delivered fresh from the best local eateries!">
+    <meta name="theme-color" content="#C41E3A">
+    <title>NoriNomu - Authentic Japanese Delivery</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header with Logo -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1 class="logo-text">🍣 NoriNomu</h1>
+                </div>
+                <button class="menu-toggle" aria-label="Toggle navigation menu" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" role="navigation" aria-label="Main menu">
+        <div class="container">
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#category-sushi" class="nav-link" data-category="sushi">🍣 Sushi</a></li>
+                <li><a href="#category-sashimi" class="nav-link" data-category="sashimi">🐟 Sashimi</a></li>
+                <li><a href="#category-ramen" class="nav-link" data-category="ramen">🍜 Ramen</a></li>
+                <li><a href="#category-udon" class="nav-link" data-category="udon">🍲 Udon</a></li>
+                <li><a href="#category-tempura" class="nav-link" data-category="tempura">🍤 Tempura</a></li>
+                <li><a href="#category-donburi" class="nav-link" data-category="donburi">🍚 Donburi</a></li>
+                <li><a href="#category-yakitori" class="nav-link" data-category="yakitori">🍗 Yakitori</a></li>
+                <li><a href="#category-appetizers" class="nav-link" data-category="appetizers">🥢 Appetizers</a></li>
+            </ul>
+            <div class="location-selector">
+                <label for="deliveryLocation" class="location-label">📍 Delivery to:</label>
+                <select id="deliveryLocation" class="location-select" aria-label="Select delivery location">
+                    <option value="">Select location...</option>
+                    <option value="downtown">Downtown</option>
+                    <option value="midtown">Midtown</option>
+                    <option value="uptown">Uptown</option>
+                    <option value="waterfront">Waterfront</option>
+                    <option value="eastside">Eastside</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" role="region" aria-label="Hero section">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Craving Authentic Japanese Flavours?</h2>
+                <p>Browse, pick, and get your favourites delivered fresh from the best local eateries!</p>
+                <button class="cta-button" id="exploreBtn">Explore Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="search-section" role="region" aria-label="Search section">
+        <div class="container">
+            <div class="search-box">
+                <input 
+                    type="search" 
+                    id="searchInput" 
+                    class="search-input" 
+                    placeholder="Search dishes, restaurants, or ingredients..."
+                    aria-label="Search for dishes"
+                >
+                <button class="search-btn" aria-label="Search">🔍</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Category Sections -->
+            <section id="category-sushi" class="category-section" role="region" aria-labelledby="sushi-heading">
+                <h3 id="sushi-heading" class="category-title">🍣 Sushi</h3>
+                <div class="dishes-grid" id="sushi-grid">
+                    <!-- Dynamically populated -->
+                </div>
+            </section>
+
+            <section id="category-sashimi" class="category-section" role="region" aria-labelledby="sashimi-heading">
+                <h3 id="sashimi-heading" class="category-title">🐟 Sashimi</h3>
+                <div class="dishes-grid" id="sashimi-grid">
+                    <!-- Dynamically populated -->
+                </div>
+            </section>
+
+            <section id="category-ramen" class="category-section" role="region" aria-labelledby="ramen-heading">
+                <h3 id="ramen-heading" class="category-title">🍜 Ramen</h3>
+                <div class="dishes-grid" id="ramen-grid">
+                    <!-- Dynamically populated -->
+                </div>
+            </section>
+
+            <section id="category-udon" class="category-section" role="region" aria-labelledby="udon-heading">
+                <h3 id="udon-heading" class="category-title">🍲 Udon</h3>
+                <div class="dishes-grid" id="udon-grid">
+                    <!-- Dynamically populated -->
+                </div>
+            </section>
+
+            <section id="category-tempura" class="category-section" role="region" aria-labelledby="tempura-heading">
+                <h3 id="tempura-heading" class="category-title">🍤 Tempura</h3>
+                <div class="dishes-grid" id="tempura-grid">
+                    <!-- Dynamically populated -->
+                </div>
+            </section>
+
+            <section id="category-donburi" class="category-section" role="region" aria-labelledby="donburi-heading">
+                <h3 id="donburi-heading" class="category-title">🍚 Donburi</h3>
+                <div class="dishes-grid" id="donburi-grid">
+                    <!-- Dynamically populated -->
+                </div>
+            </section>
+
+            <section id="category-yakitori" class="category-section" role="region" aria-labelledby="yakitori-heading">
+                <h3 id="yakitori-heading" class="category-title">🍗 Yakitori</h3>
+                <div class="dishes-grid" id="yakitori-grid">
+                    <!-- Dynamically populated -->
+                </div>
+            </section>
+
+            <section id="category-appetizers" class="category-section" role="region" aria-labelledby="appetizers-heading">
+                <h3 id="appetizers-heading" class="category-title">🥢 Appetizers</h3>
+                <div class="dishes-grid" id="appetizers-grid">
+                    <!-- Dynamically populated -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About NoriNomu</h4>
+                    <p>Your gateway to authentic Japanese cuisine delivered right to your door.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: hello@norinomu.com</p>
+                    <p>Phone: 1-800-NORINOMU</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 NoriNomu. All rights reserved. 🍣</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Notification -->
+    <div id="cartNotification" class="cart-notification" role="status" aria-live="polite">
+        Item added to cart! 🛒
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "norinomu",
+  "version": "1.0.0",
+  "description": "NoriNomu - Authentic Japanese food delivery web application",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo 'Open index.html in Live Server'"
+  },
+  "keywords": [
+    "japanese",
+    "food",
+    "delivery",
+    "sushi",
+    "ramen",
+    "restaurant"
+  ],
+  "author": "NoriNomu Team",
+  "license": "MIT",
+  "devDependencies": {}
+}
